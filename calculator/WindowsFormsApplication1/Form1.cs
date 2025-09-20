@@ -40,11 +40,6 @@ namespace WindowsFormsApplication1
             button22.Enabled = true;
         }
 
-        private void Form1_Load(object sender, EventArgs e)
-        {
-
-        }
-
         private void button6_Click(object sender, EventArgs e)
         {
             textBox1.Text += "1";
@@ -267,3 +262,4 @@ namespace WindowsFormsApplication1
         }
     }
 }
+
